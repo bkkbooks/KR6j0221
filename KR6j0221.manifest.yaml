@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6j0221/v1
+canonical_location: https://kanripo.org/bkk/KR6j0221/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 金剛光焰止風雨陀羅尼經
+  identifiers:
+    alt_id:
+    - T19n1027a
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n1027a.xml
+    old_id: T19n1027a
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0221_000.yaml, hash: 'sha256:696de6df8b265ccd15ccf8659f8921b0062e7b46680faaee5fea671435242967'}
+  - {seq: 1, filename: KR6j0221_001.yaml, hash: 'sha256:4b90189acae440c322d863550cbb8c5f4b1f493ea24fe69ec388da1f6cccfd2e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0221_001.markers.yaml, hash: 'sha256:9800cf5eff7cf9a17fe62ec6f9849f2203286bfa05d444d4e112ce39c431a69e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0221_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 11321
+  label: 金剛光焰止風雨陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:d51495265e36d92b7ede7c154f4f96d2d5e021c39c4e9bc5193e563890060e17
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

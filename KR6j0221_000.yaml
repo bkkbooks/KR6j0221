@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0221/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛光焰止風雨陀羅尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n1027a.xml
+    old_id: T19n1027a
+hash: sha256:696de6df8b265ccd15ccf8659f8921b0062e7b46680faaee5fea671435242967

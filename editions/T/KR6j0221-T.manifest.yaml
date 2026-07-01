@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0221/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0221/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛光焰止風雨陀羅尼經
+  identifiers:
+    krp: KR6j0221
+    cbeta: T19n1027a
+    cbeta_old_id: T19n1027a
+    authorityid: CA0001665a
+    json_key: T1027a
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n1027a.xml
+    old_id: T19n1027a
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0221_000-T.yaml, hash: 'sha256:696de6df8b265ccd15ccf8659f8921b0062e7b46680faaee5fea671435242967'}
+  - {seq: 1, filename: KR6j0221_001-T.yaml, hash: 'sha256:dbcdffccff4c944a852995c3c749abf9039f301ee6c4f8862a9fdc80801b09eb'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0221_000-T.markers.yaml, hash: 'sha256:7fe89755b927e8134efb8b4516384d1eddf0ba5dc325fd15f19a03cf357c500a'}
+  - {seq: 1, role: markers, filename: assets/KR6j0221_001-T.markers.yaml, hash: 'sha256:0e0c81fdd0ac271d95506f8b5c03e829e891847319e6300531d2f57260d63967'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0221_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 11321
+  label: 金剛光焰止風雨陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:f785dee87d650da5f93a4dfa4d263e02aad7893723d153c66e295ba050693fea
