@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0221_000.yaml, hash: 'sha256:696de6df8b265ccd15ccf8659f8921b0062e7b46680faaee5fea671435242967'}
-  - {seq: 1, filename: KR6j0221_001.yaml, hash: 'sha256:4b90189acae440c322d863550cbb8c5f4b1f493ea24fe69ec388da1f6cccfd2e'}
+  - {seq: 1, filename: KR6j0221_001.yaml, hash: 'sha256:dbcdffccff4c944a852995c3c749abf9039f301ee6c4f8862a9fdc80801b09eb'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0221_001.markers.yaml, hash: 'sha256:9800cf5eff7cf9a17fe62ec6f9849f2203286bfa05d444d4e112ce39c431a69e'}
+  - {seq: 0, role: markers, filename: assets/KR6j0221_000.markers.yaml, hash: 'sha256:0d37f56449a0b63e4fadb0b8a80a9ed32a5addf5fefd3a7d1d56b63e79f94052'}
+  - {seq: 1, role: markers, filename: assets/KR6j0221_001.markers.yaml, hash: 'sha256:4638ed83ba197bbcc8ea259db6fb0715276930f9ed78b2e129ce4b42406946e2'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 金剛光焰止風雨陀羅尼經
   type: juan
   level: 1
-hash: sha256:d51495265e36d92b7ede7c154f4f96d2d5e021c39c4e9bc5193e563890060e17
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:4734b2108119eb5b2604c59de4f9c88262aa4b5047bb52dd7457f35362ef2932
